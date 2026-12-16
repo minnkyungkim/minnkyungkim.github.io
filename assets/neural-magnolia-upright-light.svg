@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Neural Magnolia — Upright</title>
+  <desc id="desc">Ivory mark for dark backgrounds. Upright magnolia petals and a sparse branching neural graph.</desc>
+  <g id="master-mark">
+    <g fill="none" stroke="#F3F0E6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M500 774 V677 C500 644 482 617 444 606 C342 582 267 526 240 430"/>
+      <path d="M500 677 C500 644 518 617 556 606 C658 582 733 526 760 430"/>
+      <path d="M240 430 C300 426 356 453 405 492 C439 520 471 571 500 620 C529 571 561 520 595 492 C644 453 700 426 760 430"/>
+      <path d="M405 492 C365 413 414 329 500 250 C586 329 635 413 595 492"/>
+      <path d="M500 620 C468 558 488 508 529 468 C550 447 558 422 558 398"/>
+    </g>
+    <g fill="#F3F0E6">
+      <circle cx="240" cy="430" r="18.5"/>
+      <circle cx="500" cy="250" r="18.5"/>
+      <circle cx="760" cy="430" r="18.5"/>
+      <circle cx="500" cy="620" r="20"/>
+    </g>
+    <circle cx="558" cy="398" r="19" fill="#AFC4A2"/>
+  </g>
+</svg>
