@@ -35,7 +35,8 @@
     <div class="hero-copy">
       <div class="intro-label"><span class="intro-dot"></span> Statistics · Machine learning</div>
       <h1>How we learn,<br> <em>what we become.</em></h1>
-      <p class="hero-bio">I'm <strong>Minnkyung Kim</strong> (김민경), a researcher with a background in economics, statistics, and AI engineering. I study how people and AI systems make decisions with incomplete evidence. I aim to develop learning algorithms that help people discern when to trust an answer and when to inquire further.</p>
+      <p class="hero-bio">I'm <strong>Minnkyung Kim</strong> (김민경), a researcher with a background in economics, statistics, and AI engineering. I am interested in how humans and machines learn, reason, and make decisions under uncertainty.</p>
+      <p class="hero-bio">I aim to develop learning algorithms that augment human capabilities while preserving our capacity for independent judgment.</p>
       <div class="hero-actions"><a class="button primary" href="#research">Explore research</a><a class="button secondary" href="#projects">View projects</a></div>
     </div>
     <div class="brand-hero" aria-label="Neural Magnolia personal research identity">
@@ -47,35 +48,35 @@
   <section class="research shell" id="research">
     <div class="section-heading">
       <div><p class="eyebrow">Research direction</p><h2>Reliable intelligence,<br> <em>responsible action.</em></h2></div>
-      <p class="section-intro">My research interests concern how intelligent systems learn from incomplete information, reason under uncertainty, and make decisions. I am particularly interested in how these processes can be understood and improved through statistical and computational approaches, and how they might contribute to human learning and judgment.</p>
+      <p class="section-intro">I explore the statistical and computational foundations of learning and decision-making under uncertainty. My research interests include how intelligent systems acquire and evaluate information, adapt to new evidence, and support human reasoning and judgment.</p>
     </div>
     <div class="agenda">
       <article class="agenda-item">
         <div class="agenda-icon" aria-hidden="true"><span class="orbit-dot"></span><span class="orbit-dot"></span><span class="orbit-dot"></span></div>
-        <div><h3>Inference under selective observation</h3><p>What can a system learn about its own errors when it receives feedback on only some of its decisions?</p></div>
-        <details><summary>Further questions</summary><ul><li>Under what assumptions can we identify the value of an additional measurement?</li><li>Suppose an AI assistant checks only the answers it doubts. How can we estimate the value of checking answers it gives with confidence?</li></ul></details>
+        <div><h3>Inference under selective observation</h3><p>What can we reliably infer when the information available to us depends on the decisions we make?</p></div>
+        <details><summary>Further questions</summary><ul><li>What can a system learn about its own errors when it receives feedback on only some of its decisions?</li><li>Under what assumptions can we identify the value of an additional measurement?</li><li>Suppose an AI assistant checks only the answers it doubts. How can we estimate the value of checking answers it gives with confidence?</li></ul></details>
       </article>
       <article class="agenda-item">
         <div class="agenda-icon learn-icon" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div><h3>Reliable sequential decisions</h3><p>How can an AI agent learn when to continue with a plan and when to revise it as new evidence emerges?</p></div>
+        <div><h3>Reliable sequential decision-making</h3><p>How can intelligent systems learn to make reliable decisions as information accumulates and circumstances change?</p></div>
         <details><summary>Further questions</summary><ul><li>How can we estimate the risk of failure while a task is still underway?</li><li>Can feedback teach an agent when to correct its own work and when to ask a person for help?</li></ul></details>
       </article>
       <article class="agenda-item">
         <div class="agenda-icon foundations-icon" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div><h3>Human capability augmentation</h3><p>Does working with an AI assistant help people recognize mistakes when they later work independently?</p></div>
-        <details><summary>Further questions</summary><ul><li>How can we distinguish gains in immediate performance from lasting improvements in judgment?</li><li>When does showing uncertainty help someone challenge a plausible but incorrect answer?</li></ul></details>
+        <div><h3>Human capability augmentation</h3><p>How can learning algorithms support human reasoning while strengthening our capacity for independent judgment?</p></div>
+        <details><summary>Further questions</summary><ul><li>How can AI assistance help people discern when to trust an answer and when to inquire further?</li><li>Does working with an AI assistant improve people’s ability to recognize mistakes when working independently?</li><li>How can we distinguish immediate improvements in performance from lasting gains in human capability?</li></ul></details>
       </article>
     </div>
     <div class="framework">
-      <div class="framework-copy"><p class="eyebrow">Example</p><h3>Checking a scientific claim.</h3><p>An agent finds a paper that appears to support a claim. Can it spot a mismatch, revise the claim, and flag any remaining uncertainty for a reader?</p></div>
-      <ol class="trajectory"><li><span></span><strong>Reason</strong><small>Define the claim</small></li><li><span></span><strong>Act</strong><small>Find a source</small></li><li><span></span><strong>Verify</strong><small>Check support</small></li><li><span></span><strong>Recover</strong><small>Revise the claim</small></li><li><span></span><strong>Escalate</strong><small>Ask for review</small></li></ol>
+      <div class="framework-copy"><p class="eyebrow">Research framework</p><h3>Learning under uncertainty.</h3><p>Learning involves an ongoing relationship between observation, inference, action, and feedback. I am interested in how this process can inform the development of intelligent systems that support human decision-making.</p></div>
+      <ol class="trajectory"><li><span></span><strong>Observe</strong><small>Gather evidence</small></li><li><span></span><strong>Infer</strong><small>Form beliefs</small></li><li><span></span><strong>Decide</strong><small>Choose a course</small></li><li><span></span><strong>Act</strong><small>Carry it out</small></li><li><span></span><strong>Learn</strong><small>Update beliefs</small></li></ol>
     </div>
   </section>
   <section id="projects" class="projects">
     <div class="shell project-inner">
-      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Evaluating scientific AI.</h2></div><p class="section-intro">Would you choose a different model if its overall accuracy improved while its performance across answer categories declined?</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Evaluating scientific AI.</h2></div><p class="section-intro">How should we evaluate scientific AI when different measures of performance lead to different conclusions?</p></div>
       <article class="project-feature">
-        <div class="project-text"><p class="project-type">Research software</p><h3>SciAgentEval</h3><p>SciAgentEval examines how accurately AI systems answer scientific questions, how consistently evaluators judge them, and whether cited evidence supports their claims.</p><p>In a comparison on 500 PubMedQA questions, accuracy rose from 54.2% to 56.2% while macro-F1 fell from 0.349 to 0.290. The accuracy difference was uncertain (95% confidence interval, −2.2 to +6.2 percentage points).</p>
+        <div class="project-text"><p class="project-type">Research software</p><h3>SciAgentEval</h3><p>SciAgentEval examines how accurately AI systems answer scientific questions, how consistently evaluators judge them, and whether cited evidence supports their claims.</p><p>In a comparison on 500 PubMedQA questions, accuracy rose from 54.2% to 56.2% while macro-F1 fell from 0.349 to 0.290. The accuracy difference was uncertain (95% confidence interval, −2.2 to +6.2 percentage points).</p><p>These findings illustrate how the choice of evaluation metric and the uncertainty surrounding an estimate can influence judgments about model performance.</p>
 <div class="hero-actions">
   <a class="button primary"
      href="https://minnkyungkim.github.io/SciAgentEval/"
@@ -105,11 +106,6 @@
   </section>
   <section id="about" class="about shell">
     <div class="about-main"><p class="eyebrow">About me</p><h2>Curiosity grounded<br>in <em>human values.</em></h2>
-      <p>My intellectual interests have long centered on how we learn, how we come to know, and how we might extend the limits of what we are capable of doing.</p>
-      <p>My studies in economics and statistics have shaped my understanding of decision-making, uncertainty, and the nature of evidence. My subsequent studies in AI engineering have led me to explore how learning algorithms might contribute to the advancement of human capabilities.</p>
-      <p>Through my experience as an educator, I have come to appreciate learning as a profoundly human endeavor, intimately connected with the development of independent judgment, creativity, and moral responsibility.</p>
-      <p>I am particularly interested in the relationship between human and machine learning, and in how advances in artificial intelligence might enrich our capacity to understand, create, and make informed decisions.</p>
-      <p>Ultimately, I hope to contribute to a future in which technological progress is accompanied by the cultivation of human agency, wisdom, and well-being.</p>
       <a class="text-link" href="https://github.com/minnkyungkim" target="_blank" rel="noopener noreferrer">Connect on GitHub</a></div>
     <div class="education"><h3>Academic background</h3><div class="edu-row"><span class="edu-icon"></span><div><h4>AI Engineering</h4><p>PhD coursework completed</p></div></div><div class="edu-row"><span class="edu-icon"></span><div><h4>Statistics</h4><p>Master of Science</p></div></div><div class="edu-row"><span class="edu-icon"></span><div><h4>Economics</h4><p>Bachelor's degree</p></div></div></div>
   </section>
