@@ -5,8 +5,7 @@ Personal research website of Minnkyung Kim.
 ## Research Interests
 
 - Inference under Selective Observation
-- Sequential Decision-Making
-- Reliable Machine Learning
+- Reliable Sequential Decision-Making
 - Human Capability Augmentation
 
 **Website:** https://minnkyungkim.github.io/
