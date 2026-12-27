@@ -10,6 +10,25 @@
 <link rel="stylesheet" href="style.css">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('nm-theme')||'light'}catch(e){}</script>
 <script src="main.js" defer></script>
+<style>
+.framework{grid-template-columns:1fr 1.2fr;gap:24px;padding:30px 5%}
+.framework h3{font-size:clamp(26px,2.55vw,34px);line-height:1.15;margin:12px 0 16px;text-wrap:balance}
+.framework .framework-copy p:last-child{font-size:16px;line-height:1.75;max-width:43ch}
+.learning-cycle{display:block;width:100%;max-width:490px;justify-self:center;color:var(--ink)}
+.learning-cycle .loop{color:var(--leaf)}
+.learning-cycle .stage{font-size:16px;font-weight:600}
+.learning-cycle .caption{font-size:13px;fill:var(--muted)}
+@media(max-width:880px){
+  .framework{grid-template-columns:1fr;gap:14px;padding:26px 5%}
+  .framework .framework-copy p:last-child{max-width:none}
+}
+@media(max-width:500px){
+  .framework{padding:23px 16px}
+  .learning-cycle{width:calc(100% + 20px);max-width:none}
+  .learning-cycle .stage{font-size:20px}
+  .learning-cycle .caption{font-size:16px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -69,7 +88,27 @@
     </div>
     <div class="framework">
       <div class="framework-copy"><p class="eyebrow">Research framework</p><h3>From observation to understanding.</h3><p>I am interested in how observations become knowledge, how knowledge informs action, and how experience shapes subsequent learning.</p></div>
-      <ol class="trajectory"><li><span></span><strong>Observe</strong><small>Gather evidence</small></li><li><span></span><strong>Interpret</strong><small>Find patterns</small></li><li><span></span><strong>Infer</strong><small>Form a view</small></li><li><span></span><strong>Apply</strong><small>Put to use</small></li><li><span></span><strong>Reflect</strong><small>Review results</small></li></ol>
+      <svg class="learning-cycle" viewBox="0 0 480 350" role="img" aria-labelledby="cycle-title cycle-desc" fill="currentColor" text-anchor="middle">
+        <title id="cycle-title">Learning cycle</title>
+        <desc id="cycle-desc">Observe: gather evidence. Interpret: find patterns. Infer: form a view. Apply: put to use. Reflect: review results, then return to observation.</desc>
+        <defs>
+          <marker id="cycle-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 6 4 1 7" stroke="var(--leaf)" fill="none" stroke-linejoin="round" stroke-linecap="round"/></marker>
+          <g id="cycle-step">
+            <path d="M14 -119.18 A120 120 0 0 1 108.25 -51.79" fill="none" stroke="currentColor" stroke-width="1.8" marker-end="url(#cycle-arrow)"/>
+            <circle cy="-120" r="9" fill="var(--subtle)" stroke="currentColor" stroke-width="1.5"/>
+            <circle cy="-120" r="5"/>
+          </g>
+        </defs>
+        <g transform="translate(240 186)" class="loop">
+          <use href="#cycle-step"/><use href="#cycle-step" transform="rotate(72)"/><use href="#cycle-step" transform="rotate(144)"/><use href="#cycle-step" transform="rotate(216)"/><use href="#cycle-step" transform="rotate(288)"/>
+        </g>
+        <text x="240" y="196" font-family="Georgia,serif" font-style="italic" font-size="34">Learning</text>
+        <text x="240" y="24" class="stage">Observe</text><text x="240" y="44" class="caption">Gather evidence</text>
+        <text x="418" y="144" class="stage">Interpret</text><text x="418" y="164" class="caption">Find patterns</text>
+        <text x="311" y="317" class="stage">Infer</text><text x="311" y="337" class="caption">Form a view</text>
+        <text x="169" y="317" class="stage">Apply</text><text x="169" y="337" class="caption">Put to use</text>
+        <text x="62" y="144" class="stage">Reflect</text><text x="62" y="164" class="caption">Review results</text>
+      </svg>
     </div>
   </section>
   <section id="projects" class="projects">
