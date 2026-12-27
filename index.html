@@ -87,27 +87,32 @@
       </article>
     </div>
     <div class="framework">
-      <div class="framework-copy"><p class="eyebrow">Conceptual framework</p><h3>From observation to understanding.</h3><p>I am interested in how observations become knowledge, how knowledge informs action, and how experience shapes subsequent learning.</p></div>
-      <svg class="learning-cycle" viewBox="0 0 480 350" role="img" aria-labelledby="cycle-title cycle-desc" fill="currentColor" text-anchor="middle">
-        <title id="cycle-title">Learning cycle</title>
-        <desc id="cycle-desc">Observe: gather evidence. Interpret: find patterns. Infer: form a view. Apply: put to use. Reflect: review results, then return to observation.</desc>
+      <div class="framework-copy"><p class="eyebrow">Conceptual framework</p><h3>From evidence to responsible action.</h3><p>I study how people and AI systems decide what to trust, what to verify, and when to ask for help, and how the results of those decisions shape what they learn next.</p></div>
+      <svg class="learning-cycle" viewBox="0 0 480 370" role="img" aria-labelledby="cycle-title cycle-desc" fill="currentColor" text-anchor="middle">
+        <title id="cycle-title">From evidence to responsible action.</title>
+        <desc id="cycle-desc">Judgment is at the center of a clockwise cycle. Observe: gather evidence. Infer: estimate uncertainty. Decide: answer, verify, or ask. Act: carry it out. Learn: update from feedback. Decisions shape what we observe next.</desc>
         <defs>
           <marker id="cycle-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 6 4 1 7" stroke="var(--leaf)" fill="none" stroke-linejoin="round" stroke-linecap="round"/></marker>
           <g id="cycle-step">
-            <path d="M14 -119.18 A120 120 0 0 1 108.25 -51.79" fill="none" stroke="currentColor" stroke-width="1.8" marker-end="url(#cycle-arrow)"/>
-            <circle cy="-120" r="9" fill="var(--subtle)" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M14 -119.18 A120 120 0 0 1 108.25 -51.79" fill="none" stroke="var(--leaf)" stroke-width="1.8" marker-end="url(#cycle-arrow)"/>
+            <circle cy="-120" r="9" fill="var(--node-fill, var(--subtle))" stroke="currentColor" stroke-width="1.5"/>
             <circle cy="-120" r="5"/>
           </g>
         </defs>
         <g transform="translate(240 186)" class="loop">
-          <use href="#cycle-step"/><use href="#cycle-step" transform="rotate(72)"/><use href="#cycle-step" transform="rotate(144)"/><use href="#cycle-step" transform="rotate(216)"/><use href="#cycle-step" transform="rotate(288)"/>
+          <use href="#cycle-step"/><use href="#cycle-step" transform="rotate(72)"/><use href="#cycle-step" transform="rotate(144)" style="--node-fill:var(--primary);color:var(--primary)"/><use href="#cycle-step" transform="rotate(216)"/><use href="#cycle-step" transform="rotate(288)"/>
         </g>
-        <text x="240" y="196" font-family="Georgia,serif" font-style="italic" font-size="34">Learning</text>
+        <text x="240" y="209" font-family="Georgia,serif" font-style="italic" font-size="34">Judgment</text>
         <text x="240" y="24" class="stage">Observe</text><text x="240" y="44" class="caption">Gather evidence</text>
-        <text x="418" y="144" class="stage">Interpret</text><text x="418" y="164" class="caption">Find patterns</text>
-        <text x="311" y="317" class="stage">Infer</text><text x="311" y="337" class="caption">Form a view</text>
-        <text x="169" y="317" class="stage">Apply</text><text x="169" y="337" class="caption">Put to use</text>
-        <text x="62" y="144" class="stage">Reflect</text><text x="62" y="164" class="caption">Review results</text>
+        <text x="419" y="144" class="stage">Infer</text>
+        <text x="419" y="164" class="caption">Estimate<tspan x="419" dy="19">uncertainty</tspan></text>
+        <text x="311" y="317" class="stage">Decide</text>
+        <text x="311" y="337" class="caption">Answer, verify,<tspan x="311" dy="19">or ask</tspan></text>
+        <text x="169" y="317" class="stage">Act</text>
+        <text x="169" y="337" class="caption">Carry it out</text>
+        <text x="61" y="144" class="stage">Learn</text>
+        <text x="61" y="164" class="caption">Update from<tspan x="61" dy="19">feedback</tspan></text>
+        <text x="84" y="29" class="caption">Decisions shape<tspan x="84" dy="19">what we observe</tspan><tspan x="84" dy="19">next</tspan></text>
       </svg>
     </div>
   </section>
@@ -115,7 +120,7 @@
     <div class="shell project-inner">
       <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Evaluating scientific AI.</h2></div><p class="section-intro">How should we evaluate scientific AI when different measures of performance lead to different conclusions?</p></div>
       <article class="project-feature">
-        <div class="project-text"><p class="project-type">Research software</p><h3>SciAgentEval</h3><p>SciAgentEval examines how accurately AI systems answer scientific questions, how consistently evaluators judge them, and whether cited evidence supports their claims.</p><p>In a comparison of two TF-IDF logistic regression models on 500 PubMedQA questions, incorporating abstract sections alongside the question increased observed accuracy from 54.2% to 56.2%, while macro-F1 declined from 0.349 to 0.290. The accuracy difference was uncertain (95% confidence interval, −2.2 to +6.2 percentage points).</p><p>These findings illustrate how the choice of evaluation metric and the uncertainty surrounding an estimate can influence judgments about model performance.</p>
+        <div class="project-text"><p class="project-type">Research software</p><h3>SciAgentEval</h3><p>SciAgentEval examines how accurately AI systems answer scientific questions, how consistently evaluators judge them, and whether cited evidence supports their claims.</p><p>Two TF-IDF logistic regression models were compared on 500 PubMedQA questions. Adding abstract sections to the question raised observed accuracy from 54.2% to 56.2% (95% confidence interval for the change, −2.2 to +6.2 percentage points). Macro-F1 fell from 0.349 to 0.290, a change of −0.059 (95% confidence interval, −0.104 to −0.014).</p><p>The accuracy gain was uncertain, while the decline in macro-F1 was clearer because its interval excluded zero.</p><p>A small pilot examined 48 responses from two small language models on 24 questions and 192 repeated judge decisions.</p>
 <div class="hero-actions">
   <a class="button primary"
      href="https://minnkyungkim.github.io/SciAgentEval/"
